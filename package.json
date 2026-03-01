@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-html",
+  "version": "1.0.0",
+  "description": "Custom Interactive Developer Portfolio",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./css/input.css -o ./dist/output.css",
+    "dev": "tailwindcss -i ./css/input.css -o ./dist/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

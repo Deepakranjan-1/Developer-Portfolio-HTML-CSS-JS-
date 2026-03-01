@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Ranjan Sahoo | Software Developer</title>
+    <meta name="description" content="Portfolio of Deepak Ranjan Sahoo, an Entry-Level Software Developer.">
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body
+    class="bg-background text-slate-300 font-sans transition-colors duration-500 selection:bg-primary/30 selection:text-white overflow-x-hidden relative">
+    <!-- Subtle Background Grid -->
+    <div class="fixed inset-0 bg-grid-white opacity-20 pointer-events-none -z-10"></div>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"
+        class="fixed top-0 left-0 w-4 h-4 rounded-full bg-primary/50 backdrop-blur-sm pointer-events-none z-50 transform -translate-x-1/2 -translate-y-1/2 transition-transform duration-100 ease-out hidden md:block">
+    </div>
+
+    <!-- Navbar -->
+    <header id="navbar" class="fixed top-0 w-full z-40 transition-all duration-300 py-6 border-b border-transparent">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="#" class="font-display font-bold text-xl tracking-wider text-white flex items-center gap-2 z-50">
+                <span
+                    class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-sm shadow-[0_0_15px_rgba(139,92,246,0.5)]">DR</span>
+                <span class="light:text-slate-900">Deepak.dev</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+                <!-- Theme Toggle -->
+                <button id="theme-toggle"
+                    class="p-2 rounded-full bg-white/5 hover:bg-white/10 transition-colors border border-white/10 focus:outline-none focus:ring-2 focus:ring-primary light:border-slate-300"
+                    aria-label="Toggle Theme">
+                    <!-- Icon injected by JS -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        class="text-white" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-toggle" class="md:hidden z-50 p-2 text-white light:text-slate-800 focus:outline-none">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobile-menu"
+            class="hidden absolute top-0 left-0 w-full h-screen bg-surface/95 backdrop-blur-xl flex flex-col items-center justify-center gap-8 -z-10 light:bg-white/95">
+            <a href="#about" class="heading-lg text-2xl nav-link">About</a>
+            <a href="#skills" class="heading-lg text-2xl nav-link">Skills</a>
+            <a href="#projects" class="heading-lg text-2xl nav-link">Projects</a>
+            <a href="#experience" class="heading-lg text-2xl nav-link">Experience</a>
+            <a href="#contact" class="heading-lg text-2xl nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+            <!-- Background Glows -->
+            <div
+                class="absolute top-1/4 -left-32 w-96 h-96 bg-primary/30 rounded-full mix-blend-screen filter blur-[100px] animate-blob">
+            </div>
+            <div
+                class="absolute top-1/3 -right-32 w-96 h-96 bg-accent/30 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-2000">
+            </div>
+            <div
+                class="absolute -bottom-32 left-1/3 w-96 h-96 bg-primary/20 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-4000">
+            </div>
+
+            <div class="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center relative z-10">
+                <div class="reveal">
+                    <p class="text-primary font-medium tracking-widest uppercase mb-4 text-sm md:text-base">Hello,
+                        World. I am</p>
+                    <h1 class="heading-xl">Deepak Ranjan Sahoo</h1>
+                    <!-- Typewriter container -->
+                    <div class="h-12 md:h-20 mb-6">
+                        <h2 id="typewriter"
+                            class="text-3xl md:text-5xl font-display font-medium text-slate-300 light:text-slate-700">
+                        </h2>
+                    </div>
+                    <p class="text-slate-400 max-w-lg mb-10 text-lg leading-relaxed light:text-slate-600">
+                        Building intelligent and scalable web solutions with a strong foundation in software engineering
+                        and AI integration.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#projects" class="btn-primary">View Projects</a>
+                        <a href="#contact" class="btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+
+                <!-- Animated Visual -->
+                <div class="reveal reveal-delay-2 hidden md:flex justify-center items-center relative h-[500px]">
+                    <!-- Geometric Abstract Elements -->
+                    <div class="absolute w-64 h-64 border border-white/10 rounded-full animate-spin-slow"></div>
+                    <div
+                        class="absolute w-80 h-80 border border-primary/20 rounded-full animate-[spin_20s_linear_infinite_reverse]">
+                    </div>
+                    <div
+                        class="relative w-48 h-48 bg-gradient-to-br from-primary to-accent rounded-full opacity-80 mix-blend-screen blur-xl animate-pulse">
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <!-- Embedded decorative code panel -->
+                        <div
+                            class="glass-panel p-6 w-72 transform rotate-6 hover:rotate-0 transition-transform duration-500 hover:scale-105">
+                            <div class="flex gap-2 mb-4">
+                                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                            </div>
+                            <div class="font-mono text-xs text-slate-300 space-y-2">
+                                <p><span class="text-accent">const</span> <span class="text-white">engineer</span> <span
+                                        class="text-accent">=</span> {</p>
+                                <p class="pl-4">skills: [<span class="text-green-400">'Python'</span>, <span
+                                        class="text-green-400">'React'</span>, <span
+                                        class="text-green-400">'JS'</span>],
+                                </p>
+                                <p class="pl-4">passion: <span class="text-green-400">'AI & Web'</span>,</p>
+                                <p class="pl-4">build: <span class="text-primary">() =></span> <span
+                                        class="text-green-400">'Scalable Systems'</span></p>
+                                <p>}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <a href="#about"
+                class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce text-slate-500 hover:text-white transition-colors">
+                <span class="text-xs uppercase tracking-widest mb-2 font-medium">Scroll</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 relative z-10">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="reveal">
+                        <div class="relative">
+                            <!-- Decorative Image Frame -->
+                            <div
+                                class="absolute inset-0 bg-primary/20 transform translate-x-4 translate-y-4 rounded-2xl">
+                            </div>
+                            <div
+                                class="glass-panel aspect-square md:aspect-[4/5] rounded-2xl flex items-center justify-center overflow-hidden isolate relative group">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-br from-primary/10 to-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10">
+                                </div>
+                                <img src="./Deepak.png" alt="Deepak Ranjan Sahoo"
+                                    class="w-full h-full object-cover relative z-0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reveal reveal-delay-1">
+                        <h2 class="heading-lg">Architecting <span class="glow-text">Digital Value</span></h2>
+                        <p class="text-slate-400 mb-6 text-lg leading-relaxed light:text-slate-600">
+                            Entry-level Software Developer and MCA student with hands-on experience in building and
+                            integrating web applications using Python, JavaScript, and React. Strong exposure to API
+                            integration, backend logic flow, and AI-enabled systems through academic and hackathon
+                            projects.
+                        </p>
+                        <p class="text-slate-400 mb-10 text-lg leading-relaxed light:text-slate-600">
+                            Focused on writing clean code, solving real-world problems, and delivering structured,
+                            scalable solutions.
+                        </p>
+
+                        <!-- Animated Stats -->
+                        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/10 light:border-slate-200">
+                            <div>
+                                <div class="text-4xl font-display font-bold text-white light:text-slate-900 mb-2">
+                                    <span class="stat-counter" data-target="5">5</span>+
+                                </div>
+                                <div class="text-sm text-slate-500 font-medium tracking-wide uppercase">Projects</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-display font-bold text-white light:text-slate-900 mb-2">
+                                    <span class="stat-counter" data-target="2">2</span>
+                                </div>
+                                <div class="text-sm text-slate-500 font-medium tracking-wide uppercase">Hackathon Wins
+                                </div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-display font-bold text-white light:text-slate-900 mb-2">
+                                    <span class="stat-counter" data-target="6">6</span>
+                                </div>
+                                <div class="text-sm text-slate-500 font-medium tracking-wide uppercase">Certifications
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 relative z-10 bg-surface/30">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="text-center md:max-w-2xl mx-auto mb-16 reveal">
+                    <h2 class="heading-lg mb-6">Technical <span class="glow-text">Arsenal</span></h2>
+                    <p class="text-slate-400 text-lg">Mastery over the foundational web technologies, tuned for
+                        high-performance and fluid animations.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 reveal reveal-delay-1">
+                    <!-- Skill Group 1: Core Technologies -->
+                    <div class="glass-panel p-8">
+                        <h3 class="text-xl font-display font-bold mb-8 flex items-center gap-3">
+                            <span
+                                class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center border border-white/10 text-primary">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                                </svg>
+                            </span>
+                            Core Technologies
+                        </h3>
+
+                        <div class="space-y-6">
+                            <!-- Skill bar -->
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-2">
+                                    <span>Python / C / C++</span>
+                                    <span class="text-primary">90%</span>
+                                </div>
+                                <div class="h-2 w-full bg-surface rounded-full overflow-hidden">
+                                    <div
+                                        class="h-full bg-gradient-to-r from-primary to-accent rounded-full transition-all duration-1000 ease-out w-[90%]">
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-2">
+                                    <span>JavaScript / React.js</span>
+                                    <span class="text-primary">85%</span>
+                                </div>
+                                <div class="h-2 w-full bg-surface rounded-full overflow-hidden">
+                                    <div
+                                        class="h-full bg-gradient-to-r from-primary to-accent rounded-full transition-all duration-1000 ease-out w-[85%]">
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-2">
+                                    <span>REST APIs / MySQL</span>
+                                    <span class="text-primary">80%</span>
+                                </div>
+                                <div class="h-2 w-full bg-surface rounded-full overflow-hidden">
+                                    <div
+                                        class="h-full bg-gradient-to-r from-primary to-accent rounded-full transition-all duration-1000 ease-out w-[80%]">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Group 2: Advanced Techniques -->
+                    <div class="glass-panel p-8">
+                        <h3 class="text-xl font-display font-bold mb-8 flex items-center gap-3">
+                            <span
+                                class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center border border-white/10 text-primary">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 16v-4" />
+                                    <path d="M12 8h.01" />
+                                </svg>
+                            </span>
+                            Specializations
+                        </h3>
+
+                        <div class="grid grid-cols-2 gap-6">
+                            <!-- Circular Indicator / Block Skill -->
+                            <div
+                                class="bg-surface/50 p-4 rounded-xl border border-white/5 hover:border-primary/50 transition-colors group">
+                                <div class="text-3xl mb-3 group-hover:scale-110 transition-transform origin-left">🔗
+                                </div>
+                                <h4 class="font-medium text-white light:text-slate-900 mb-1">API Integration</h4>
+                                <p class="text-xs text-slate-500">OpenAI, Google, ElevenLabs</p>
+                            </div>
+                            <div
+                                class="bg-surface/50 p-4 rounded-xl border border-white/5 hover:border-primary/50 transition-colors group">
+                                <div class="text-3xl mb-3 group-hover:scale-110 transition-transform origin-left">⚙️
+                                </div>
+                                <h4 class="font-medium text-white light:text-slate-900 mb-1">Backend Logic</h4>
+                                <p class="text-xs text-slate-500">Flow Design, Auth, Databases</p>
+                            </div>
+                            <div
+                                class="bg-surface/50 p-4 rounded-xl border border-white/5 hover:border-primary/50 transition-colors group">
+                                <div class="text-3xl mb-3 group-hover:scale-110 transition-transform origin-left">🧠
+                                </div>
+                                <h4 class="font-medium text-white light:text-slate-900 mb-1">AI Exposure</h4>
+                                <p class="text-xs text-slate-500">TensorFlow, Pandas, NumPY</p>
+                            </div>
+                            <div
+                                class="bg-surface/50 p-4 rounded-xl border border-white/5 hover:border-primary/50 transition-colors group">
+                                <div class="text-3xl mb-3 group-hover:scale-110 transition-transform origin-left">🐛
+                                </div>
+                                <h4 class="font-medium text-white light:text-slate-900 mb-1">Debugging</h4>
+                                <p class="text-xs text-slate-500">Clean Code, Problem Solving</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 relative z-10">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8 reveal">
+                    <div>
+                        <h2 class="heading-lg mb-4">Selected <span class="glow-text">Works</span></h2>
+                        <p class="text-slate-400 max-w-xl text-lg">A collection of precision-engineered web experiences.
+                            Filter by discipline to explore my capabilities.</p>
+                    </div>
+
+                    <!-- Filters -->
+                    <div class="flex flex-wrap gap-3">
+                        <button
+                            class="filter-btn active-filter px-5 py-2 rounded-full text-sm font-medium bg-primary text-white shadow-[0_0_15px_rgba(139,92,246,0.4)] transition-all"
+                            data-filter="all">All</button>
+                        <button
+                            class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-white/5 text-slate-400 hover:bg-white/10 light:bg-slate-100 light:text-slate-600 transition-all border border-transparent light:border-slate-200"
+                            data-filter="ui">UI/UX</button>
+                        <button
+                            class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-white/5 text-slate-400 hover:bg-white/10 light:bg-slate-100 light:text-slate-600 transition-all border border-transparent light:border-slate-200"
+                            data-filter="web">Web App</button>
+                        <button
+                            class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-white/5 text-slate-400 hover:bg-white/10 light:bg-slate-100 light:text-slate-600 transition-all border border-transparent light:border-slate-200"
+                            data-filter="ai">AI & Logic</button>
+                    </div>
+                </div>
+
+                <!-- Project Grid -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 reveal reveal-delay-1" id="project-container">
+
+                    <!-- Card 6: AI Career Rec -->
+                    <div class="project-card glass-panel group overflow-hidden transition-all duration-500 transform"
+                        data-category="ai">
+                        <div class="aspect-video bg-surface relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                            </div>
+                            <div
+                                class="w-full h-full flex items-center justify-center text-slate-600 bg-surface group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="flex gap-2 mb-4 text-xs font-mono font-medium tracking-wider text-accent uppercase flex-wrap">
+                                <span>React</span> • <span>APIs</span> • <span>AI</span>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-white mb-2 light:text-slate-900 group-hover:text-primary transition-colors">
+                                Career Recommendation System</h3>
+                            <p class="text-slate-400 text-sm mb-6">1st Position (BPUT Hackathon) - AI-based career
+                                platform focused on backend data flow and API integration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: AURA UI -->
+                    <div class="project-card glass-panel group overflow-hidden transition-all duration-500 transform"
+                        data-category="ui">
+                        <div class="aspect-video bg-surface relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-primary/20 to-blue-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                            </div>
+                            <div
+                                class="w-full h-full flex items-center justify-center text-slate-600 bg-surface group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <path d="M3 9h18M9 21V9" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="flex gap-2 mb-4 text-xs font-mono font-medium tracking-wider text-accent uppercase flex-wrap">
+                                <span>React</span> • <span>CSS</span>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-white mb-2 light:text-slate-900 group-hover:text-primary transition-colors">
+                                AURA E-Commerce</h3>
+                            <p class="text-slate-400 text-sm mb-6">Frontend prototype containing structured product
+                                listings, responsive layouts, and interactive cart components.</p>
+                            <a href="https://github.com/Deepakranjan-1/AURA-ECommerce.git"
+                                class="inline-flex items-center gap-2 text-sm font-medium text-white light:text-slate-800 hover:text-primary transition-colors">
+                                Source Code <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Paradise Nursery -->
+                    <div class="project-card glass-panel group overflow-hidden transition-all duration-500 transform"
+                        data-category="web">
+                        <div class="aspect-video bg-surface relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-green-500/20 to-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                            </div>
+                            <div
+                                class="w-full h-full flex items-center justify-center text-slate-600 bg-surface group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="flex gap-2 mb-4 text-xs font-mono font-medium tracking-wider text-accent uppercase flex-wrap">
+                                <span>React JS</span> • <span>CSS</span>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-white mb-2 light:text-slate-900 group-hover:text-primary transition-colors">
+                                Paradise Nursery</h3>
+                            <p class="text-slate-400 text-sm mb-6">Shopping application prototype demonstrating React
+                                component composition and user-centric UI structure.</p>
+                            <a href="https://github.com/Deepakranjan-1/Paradise-Nursery-Shopping-Application.git"
+                                class="inline-flex items-center gap-2 text-sm font-medium text-white light:text-slate-800 hover:text-primary transition-colors">
+                                Source Code <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: To-Do -->
+                    <div class="project-card glass-panel group overflow-hidden transition-all duration-500 transform"
+                        data-category="web">
+                        <div class="aspect-video bg-surface relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-yellow-500/20 to-orange-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                            </div>
+                            <div
+                                class="w-full h-full flex items-center justify-center text-slate-600 bg-surface group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <polyline points="9 11 12 14 22 4" />
+                                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="flex gap-2 mb-4 text-xs font-mono font-medium tracking-wider text-accent uppercase flex-wrap">
+                                <span>HTML</span> • <span>CSS</span> • <span>JS</span>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-white mb-2 light:text-slate-900 group-hover:text-primary transition-colors">
+                                To-Do List App</h3>
+                            <p class="text-slate-400 text-sm mb-6">Task management with local storage persistence to
+                                retain tasks and dynamic UI state handling.</p>
+                            <a href="https://github.com/Deepakranjan-1/To-Do-List.git"
+                                class="inline-flex items-center gap-2 text-sm font-medium text-white light:text-slate-800 hover:text-primary transition-colors">
+                                Source Code <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 1: Calculator -->
+                    <div class="project-card glass-panel group overflow-hidden transition-all duration-500 transform"
+                        data-category="web">
+                        <div class="aspect-video bg-surface relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-blue-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                            </div>
+                            <div
+                                class="w-full h-full flex items-center justify-center text-slate-600 bg-surface group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <rect x="4" y="2" width="16" height="20" rx="2" ry="2" />
+                                    <line x1="8" y1="6" x2="16" y2="6" />
+                                    <line x1="16" y1="14" x2="16" y2="14.01" />
+                                    <line x1="16" y1="18" x2="16" y2="18.01" />
+                                    <line x1="8" y1="14" x2="8" y2="14.01" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="flex gap-2 mb-4 text-xs font-mono font-medium tracking-wider text-accent uppercase flex-wrap">
+                                <span>HTML</span> • <span>JS</span>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-white mb-2 light:text-slate-900 group-hover:text-primary transition-colors">
+                                Simple Calculator</h3>
+                            <p class="text-slate-400 text-sm mb-6">Responsive calculator built with Vanilla JS
+                                showcasing logical event-driven DOM manipulation.</p>
+                            <a href="https://github.com/Deepakranjan-1/Simple-Calculator.git"
+                                class="inline-flex items-center gap-2 text-sm font-medium text-white light:text-slate-800 hover:text-primary transition-colors">
+                                Source Code <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Connect Four -->
+                    <div class="project-card glass-panel group overflow-hidden transition-all duration-500 transform"
+                        data-category="ai">
+                        <div class="aspect-video bg-surface relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-red-500/20 to-orange-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
+                            </div>
+                            <div
+                                class="w-full h-full flex items-center justify-center text-slate-600 bg-surface group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="flex gap-2 mb-4 text-xs font-mono font-medium tracking-wider text-accent uppercase flex-wrap">
+                                <span>Python</span>
+                            </div>
+                            <h3
+                                class="text-xl font-bold text-white mb-2 light:text-slate-900 group-hover:text-primary transition-colors">
+                                Connect Four Game</h3>
+                            <p class="text-slate-400 text-sm mb-6">Implementation using Python displaying grid-based
+                                logic and algorithmic win-condition structures.</p>
+                            <a href="https://github.com/Deepakranjan-1/Connect-Four-Game.git"
+                                class="inline-flex items-center gap-2 text-sm font-medium text-white light:text-slate-800 hover:text-primary transition-colors">
+                                Source Code <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section id="experience" class="py-24 relative z-10 bg-surface/30">
+            <div class="container mx-auto px-6 md:px-12 max-w-4xl">
+                <div class="text-center mb-16 reveal">
+                    <h2 class="heading-lg mb-4">Academic & Hackathon <span class="glow-text">Experience</span></h2>
+                </div>
+
+                <div
+                    class="relative border-l-2 border-white/10 light:border-slate-200 ml-3 md:ml-0 reveal reveal-delay-1">
+                    <!-- Item 1 -->
+                    <div class="mb-12 ml-8 relative group">
+                        <div
+                            class="absolute -left-[43px] w-5 h-5 rounded-full bg-surface border-4 border-primary group-hover:scale-125 transition-transform shadow-[0_0_10px_rgba(139,92,246,0.5)]">
+                        </div>
+                        <div class="glass-panel p-6">
+                            <span class="text-sm font-mono text-accent mb-2 block">Sept 2024 - Present</span>
+                            <h3 class="text-xl font-bold text-white mb-1 light:text-slate-900">Master of Computer
+                                Application (MCA)
+                            </h3>
+                            <h4 class="text-sm text-slate-400 mb-4 uppercase tracking-wider">IMIT, Cuttack</h4>
+                            <p class="text-slate-400 text-sm">Focusing on advanced computing concepts, software
+                                engineering, and artificial intelligence integration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="mb-12 ml-8 relative group">
+                        <div
+                            class="absolute -left-[43px] w-5 h-5 rounded-full bg-surface border-4 border-slate-600 group-hover:border-primary group-hover:scale-125 transition-all">
+                        </div>
+                        <div class="glass-panel p-6">
+                            <span class="text-sm font-mono text-slate-500 mb-2 block">Aug 2020 - June 2023</span>
+                            <h3 class="text-xl font-bold text-white mb-1 light:text-slate-900">Bachelor of Arts
+                                (Economics)</h3>
+                            <h4 class="text-sm text-slate-400 mb-4 uppercase tracking-wider">Debray Nayapalli College
+                            </h4>
+                            <p class="text-slate-400 text-sm">Developed strong analytical and problem-solving skills,
+                                laying a solid foundation for logical algorithm design.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="ml-8 relative group">
+                        <div
+                            class="absolute -left-[43px] w-5 h-5 rounded-full bg-surface border-4 border-slate-600 group-hover:border-primary group-hover:scale-125 transition-all">
+                        </div>
+                        <div class="glass-panel p-6">
+                            <span class="text-sm font-mono text-slate-500 mb-2 block">Recent</span>
+                            <h3 class="text-xl font-bold text-white mb-1 light:text-slate-900">Hackathon Projects</h3>
+                            <h4 class="text-sm text-slate-400 mb-4 uppercase tracking-wider">State Level BPUT Hackathon
+                            </h4>
+                            <p class="text-slate-400 text-sm">1st Position in AI Career Recommendation System. 3rd
+                                Position in Bi-Directional Sign-Speech Interpreter.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 relative z-10">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="max-w-4xl mx-auto flex flex-col items-center">
+                    <div class="reveal text-center mb-12">
+                        <h2 class="heading-lg mb-6">Let's <span class="glow-text">Connect</span></h2>
+                        <p class="text-slate-400 text-lg">Ready to build something extraordinary? Send me
+                            a message, and let's craft the future of the web together.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full reveal reveal-delay-1">
+                        <a href="mailto:deepakkranjan.s@gmail.com"
+                            class="glass-panel p-6 flex flex-col items-center text-center gap-4 hover:-translate-y-2 transition-transform group">
+                            <div
+                                class="w-16 h-16 rounded-full bg-surface border border-white/5 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 font-medium uppercase tracking-wider mb-2">Email</p>
+                                <p class="text-white light:text-slate-900 font-medium text-xs break-all">
+                                    deepakkranjan.s@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/deepak-ranjan-sahoo-840180341"
+                            class="glass-panel p-6 flex flex-col items-center text-center gap-4 hover:-translate-y-2 transition-transform group">
+                            <div
+                                class="w-16 h-16 rounded-full bg-surface border border-white/5 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                    <rect x="2" y="9" width="4" height="12" />
+                                    <circle cx="4" cy="4" r="2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 font-medium uppercase tracking-wider mb-2">LinkedIn</p>
+                                <p class="text-white light:text-slate-900 font-medium text-sm">Deepak Ranjan Sahoo</p>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Deepakranjan-1"
+                            class="glass-panel p-6 flex flex-col items-center text-center gap-4 hover:-translate-y-2 transition-transform group">
+                            <div
+                                class="w-16 h-16 rounded-full bg-surface border border-white/5 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 font-medium uppercase tracking-wider mb-2">GitHub</p>
+                                <p class="text-white light:text-slate-900 font-medium text-sm break-all">Deepakranjan-1
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer
+        class="py-8 border-t border-white/10 light:border-slate-200 mt-12 z-10 relative bg-surface/80 backdrop-blur-md">
+        <div class="container mx-auto px-6 text-center text-sm text-slate-500 font-medium">
+            <p>&copy; 2026 Deepak Ranjan Sahoo. Built with purely hand-crafted HTML, CSS, and JS. Designed for
+                performance.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+    <script src="./js/theme.js"></script>
+    <script src="./js/scroll.js"></script>
+    <script src="./js/filter.js"></script>
+</body>
+
+</html>
